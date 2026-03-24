@@ -1,0 +1,16 @@
+{
+  "name": "stok-sayim",
+  "version": "1.0.0",
+  "description": "Yerel Ağ Barkod Stok Sayım Sistemi",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "socket.io": "^4.7.2",
+    "xlsx": "^0.18.5",
+    "selfsigned": "^2.4.1",
+    "html5-qrcode": "^2.3.8"
+  }
+}
